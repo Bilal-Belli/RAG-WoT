@@ -1,0 +1,22 @@
+[
+  {
+    "id": "urn:dev:wot:philips-hue-1",
+    "title": "Smart Living Room Light",
+    "description": "A Philips Hue smart bulb that allows changing brightness and toggling power.",
+    "properties": {
+      "status": { "type": "string", "enum": ["on", "off"] }
+    },
+    "actions": {
+      "toggle": { "description": "Turn the light on or off" }
+    }
+  },
+  {
+    "id": "urn:dev:wot:weather-station-2",
+    "title": "Basement Environment Sensor",
+    "description": "Monitors ambient temperature and relative humidity levels inside the house.",
+    "properties": {
+      "temperature": { "type": "number", "unit": "celsius" },
+      "humidity": { "type": "number", "unit": "percent" }
+    }
+  }
+]
